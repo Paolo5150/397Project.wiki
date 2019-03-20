@@ -10,3 +10,4 @@ Must have features:
 - Lua stuff
 - Collision (maybe use Bullet)
 - Input
+- Cameras with layers
