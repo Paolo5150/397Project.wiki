@@ -5,7 +5,7 @@ Must have features:
 - Materials (shader based)
 - Water
 - Textures (done)
-- 3D Models
+- 3D Models (done)
 - Terrain
 - Lua stuff
 - Collision (maybe use Bullet)
