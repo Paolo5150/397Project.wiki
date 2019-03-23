@@ -1,7 +1,7 @@
 
 Must have features:
 - Entity component (done)
-- Rendering (through render component)
+- Rendering (through render component) (done)
 - Materials (shader based)
 - Water
 - Textures (done)
@@ -10,4 +10,4 @@ Must have features:
 - Lua stuff
 - Collision (maybe use Bullet)
 - Input
-- Cameras with layers
+- Cameras with layers (done)
