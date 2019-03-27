@@ -9,5 +9,5 @@ Must have features:
 - Terrain
 - Lua stuff
 - Collision (maybe use Bullet)
-- Input
+- Input (done)
 - Cameras with layers (done)
