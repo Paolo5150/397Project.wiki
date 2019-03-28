@@ -11,3 +11,4 @@ Must have features:
 - Collision (maybe use Bullet)
 - Input (done)
 - Cameras with layers (done)
+- Lighting (done)
